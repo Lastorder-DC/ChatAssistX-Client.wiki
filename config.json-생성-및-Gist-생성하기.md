@@ -1,6 +1,7 @@
 먼저 저장소의 [https://github.com/Lastorder-DC/ChatAssistX-Client/blob/refactor/config.example.json](config.example.json) 파일을 엽니다.
 
 이 파일은 JSON 파일로, JSAssist로 설정할 수 없는 여러 설정과 플러그인/프로바이더의 설정을 담고 있습니다.
+
 **중요 : beta1 단계에서 외부이미지 사용은 권장하지 않습니다. 시청자가 설정파일 주소를 알아낼 수 있는 문제점이 있습니다.**
 
 ![Config.json setting guide](https://user-images.githubusercontent.com/18280396/35366952-465e0d12-01bf-11e8-9748-26b997edd27d.PNG)
