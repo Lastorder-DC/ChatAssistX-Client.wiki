@@ -10,7 +10,7 @@ Github 가입법은 http://all-record.tistory.com/161 http://recoveryman.tistory
 
 3. 다음을 참고하여 내용을 알맞게 수정합니다. 
 
-![preset-streamer](https://laafaan.github.io/BrCfgs/img/aaa/1.png)
+![preset-streamer](https://laafaan.github.io/BrCfgs/img/aaa/1.PNG)
 
      preset: 기본적으로 사용할 JSAssist 프리셋명입니다. 방송 중 !!preset (프리셋명) 명령어로 변경 가능합니다.
      theme: 기본적으로 사용할 ChatAssistX 테마명입니다. 방송 중 !!theme (테마명) 명령어로 변경 가능합니다.
@@ -22,7 +22,7 @@ Github 가입법은 http://all-record.tistory.com/161 http://recoveryman.tistory
      TwitchEmoticonsize: 트위치 이모티콘 사이즈를 결정합니다. 1.0/2.0/3.0이 가능하며 숫자가 클 수록 큽니다.
      streamer: 플랫폼별 스트리머 닉네임을 설정합니다. 스트리머 전용 명령어를 사용하는 데 필요합니다.
 
-![chat](https://laafaan.github.io/BrCfgs/img/aaa/2.png)
+![chat](https://laafaan.github.io/BrCfgs/img/aaa/2.PNG)
 
      chat: JSAssist 미연결시 JSAssist 프리셋을 대신하여 사용하는 설정입니다.
      platformIcon: 플랫폼(트위치/카카오/유튜브)별 아이콘을 표시합니다.
@@ -37,7 +37,7 @@ Github 가입법은 http://all-record.tistory.com/161 http://recoveryman.tistory
      backgrondColor: 채팅창의 배경색을 rgb로 설정합니다.
      chatBackgroundAlpha: 채팅창의 투명도를 설정합니다. 0에 가까울수록 투명하며 1에서 완전 불투명해집니다.
 
-![themes](https://laafaan.github.io/BrCfgs/img/aaa/3.png)
+![themes](https://laafaan.github.io/BrCfgs/img/aaa/3.PNG)
 
      themes: 테마에 대한 설정을 다룹니다. 여러 테마를 등록하여 !!theme (테마명) 명령어로 바꿀 수 있습니다.
      jsassist: 테마 이름이 들어가는 부분입니다.
@@ -46,7 +46,7 @@ Github 가입법은 http://all-record.tistory.com/161 http://recoveryman.tistory
          image.streamer: 스트리머용 뱃지 이미지 파일의 주소를 입력합니다.
          image.moderator: 모더레이터용 뱃지 이미지 파일의 주소를 입력합니다. (아직 미구현 상태입니다.)
 
-![plugins-style](https://laafaan.github.io/BrCfgs/img/aaa/4.png)
+![plugins-style](https://laafaan.github.io/BrCfgs/img/aaa/4.PNG)
 
      plugins: 플러그인들의 사용 여부와 플러그인별 설정입니다.
          command: command 플러그인이 없어져서 사용하지 않습니다. 이 세 줄은 삭제하셔도 됩니다.
@@ -56,12 +56,12 @@ Github 가입법은 http://all-record.tistory.com/161 http://recoveryman.tistory
              config.twitch/twitch_sub: 트위치 이모티콘 json 주소를 입력합니다.
          style: 스타일 플러그인입니다. 굵은글씨/이탤릭체/취소선/강제개행을 명령어를 이용해 사용 가능하게 합니다.
 
-![replace/block](https://laafaan.github.io/BrCfgs/img/aaa/5.png)
+![replace/block](https://laafaan.github.io/BrCfgs/img/aaa/5.PNG)
 
      replace: replace 플러그인입니다. 채팅 내용 중 특정 단어를 바꿔줍니다.
      block: block 플러그인입니다. 채팅 내용 중 특정 단어가 들어갔거나, 특정 닉네임의 채팅을 표시하지 않습니다.
 
-![provider](https://laafaan.github.io/BrCfgs/img/aaa/6.png)
+![provider](https://laafaan.github.io/BrCfgs/img/aaa/6.PNG)
 
      provider: 프로바이더를 설정합니다.
      JSAssist: JSAssist 또는 TAPIC으로 연결합니다.
