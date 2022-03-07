@@ -1,7 +1,7 @@
 config.json 파일은 ChatAssistX를 각 방송의 사정에 맞게 설정하는데 쓰이는 파일입니다. 이 파일은 JSON 파일로, JSAssist로 설정할 수 없는 여러 설정과 플러그인/프로바이더의 설정을 담고 있습니다.
 
 먼저, gist를 생성하셔야 합니다.
-Github 계정이 있는경우 로그인하시거나, 익명으로 생성하실수 있습니다.(로그인하시는 것이 추후 관리에 편합니다.)
+
 Github 가입법은 http://all-record.tistory.com/161 http://recoveryman.tistory.com/251 등 블로그를 참고하시면 편합니다.
 
 1. [Github Gist](https://gist.github.com/)에 접속합니다.
